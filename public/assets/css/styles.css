@@ -1,0 +1,45 @@
+:root {
+  --navy-rgb: 15, 30, 60;
+  --gold-rgb: 201, 162, 92;
+}
+
+body {
+  background: radial-gradient(circle at 85% 10%, rgba(var(--gold-rgb), 0.09), transparent 35%), #f5f0e6;
+}
+
+.glass-nav {
+  background: rgba(var(--navy-rgb), 0.48);
+  border-bottom: 1px solid rgba(var(--gold-rgb), 0.28);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.nav-scrolled {
+  background: rgba(15, 30, 60, 0.92);
+  box-shadow: 0 16px 35px rgba(6, 12, 28, 0.35);
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(115deg, rgba(15, 30, 60, 0.86) 15%, rgba(15, 30, 60, 0.62) 45%, rgba(201, 162, 92, 0.28) 100%),
+    radial-gradient(circle at 70% 30%, rgba(227, 201, 143, 0.24), transparent 48%);
+}
+
+.gold-border {
+  border: 1px solid rgba(var(--gold-rgb), 0.45);
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.text-balance {
+  text-wrap: balance;
+}

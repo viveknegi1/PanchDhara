@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: panchdahra-static
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: public
+    autoDeployTrigger: commit
